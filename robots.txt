@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nomado2103-oss.github.io/reborn/sitemap.xml
